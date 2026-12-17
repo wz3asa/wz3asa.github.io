@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜瓜电影网在线观看电视剧免费_高清剧集在线播放_蜜瓜电影网电视剧频道</title>
+<meta name="description" content="蜜瓜电影网在线观看电视剧免费，提供高清剧集在线播放、分集更新与追剧清单，界面清爽，多终端适配，随时随地轻松追剧。">
+<meta name="keywords" content="蜜瓜电影网,在线观看电视剧免费,高清剧集在线播放,免费电视剧,追剧">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="蜜瓜电影网在线观看电视剧免费_高清剧集在线播放_蜜瓜电影网电视剧频道">
+<meta property="og:description" content="蜜瓜电影网在线观看电视剧免费，高清剧集在线播放与追剧清单一目了然。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#0f8a6f;
+  --primary-dark:#0a6553;
+  --primary-light:#3fb89b;
+  --accent:#f2a03d;
+  --ink:#152a2b;
+  --ink-soft:#4a6265;
+  --line:#d8e5e2;
+  --bg:#f4faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(15,138,111,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1160px;margin:0 auto}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--primary-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--primary-light),var(--primary-dark));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink)
+}
+.nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+.nav a{padding:.3rem .1rem;font-size:.95rem;font-weight:600;color:var(--ink-soft);border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus,.nav a.active{color:var(--primary-dark);border-bottom-color:var(--primary)}
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#e6f6f1 0%,#f4faf8 55%,#fdf3e3 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-block;background:var(--primary);color:#fff;font-size:.78rem;
+  padding:.22rem .8rem;border-radius:999px;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.3;margin:0 0 1rem;color:var(--ink)}
+.hero p{color:var(--ink-soft);margin:0 0 1.5rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.68rem 1.4rem;border-radius:999px;
+  font-weight:700;cursor:pointer;border:1px solid transparent;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--primary);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.hero-stats li strong{display:block;font-size:1.35rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats li span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:4px solid #fff}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover}
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:1.9rem}
+.sec-tag{color:var(--primary);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.35rem 0 .7rem;line-height:1.35}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--primary-light)}
+.card p{color:var(--ink-soft);margin:0;font-size:.94rem}
+.card .k{color:var(--primary);font-weight:700}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-form{display:flex;gap:.5rem;flex:1;min-width:240px}
+.search-form input{
+  flex:1;padding:.6rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-form input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(15,138,111,.15)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.drama-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.drama{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:.25s;
+}
+.drama:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.drama figure{margin:0;position:relative}
+.drama figure img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.drama .tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(15,138,111,.92);color:#fff;
+  font-size:.72rem;padding:.12rem .55rem;border-radius:6px;
+}
+.drama-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.drama-body h3{font-size:.98rem;margin:0}
+.drama-meta{font-size:.8rem;color:var(--ink-soft)}
+.drama-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.26rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.like-btn.on{background:#fdeeea;color:#c9482c;border-color:#f0b8a8}
+.fav-btn.on{background:#e9f6f2;color:var(--primary-dark);border-color:var(--primary-light)}
+.empty{color:var(--ink-soft);padding:1.4rem 0;display:none}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.checklist li{display:flex;gap:.7rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";color:var(--primary);font-weight:800;flex:0 0 auto;
+}
+.accordion{display:grid;gap:.7rem}
+.acc-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.acc-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.acc-btn::after{content:"+";color:var(--primary);font-weight:800}
+.acc-item.open .acc-btn::after{content:"−"}
+.acc-panel{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem;display:none}
+.acc-item.open .acc-panel{display:block}
+.share-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.small-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.45rem 1rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.small-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;margin-top:1.2rem}
+.comment-box textarea{
+  width:100%;min-height:96px;border-radius:12px;border:1px solid var(--line);padding:.8rem;
+  font-family:inherit;font-size:.95rem;color:var(--ink);resize:vertical;
+}
+.comment-box textarea:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(15,138,111,.15)}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem}
+.comment-list li{background:var(--bg);border-radius:10px;padding:.75rem .95rem;font-size:.92rem;color:var(--ink-soft)}
+.comment-list li strong{color:var(--ink)}
+.site-footer{background:#0e2b28;color:#cfe3df;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#9fc9c0}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.84rem;color:#8fb3ac;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0e2b28;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:60;
+}
+.to-top.show{display:block}
+@media (max-width:1024px){
+  .drama-grid{grid-template-columns:repeat(3,1fr)}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{display:none;width:100%}
+  .nav.open{display:block}
+  .header-inner{flex-wrap:wrap}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.6rem 0 .2rem;border-top:1px solid var(--line);margin-top:.5rem}
+  .nav a{display:block;padding:.55rem .2rem}
+  .drama-grid{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .drama-grid{grid-template-columns:1fr;max-width:340px;margin:0 auto}
+  .hero-stats{gap:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">蜜</span>蜜瓜电影网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide" class="active">使用指南</a></li>
+        <li><a href="#library">剧集片单</a></li>
+        <li><a href="#quality">播放体验</a></li>
+        <li><a href="#tips">追剧技巧</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">互动留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">蜜瓜电影网 · 电视剧频道</span>
+        <h1>蜜瓜电影网在线观看电视剧免费，追剧更轻松</h1>
+        <p>蜜瓜电影网在线观看电视剧免费，聚合国产剧、都市情感、悬疑推理、古装传奇等热门剧集。清晰的分集列表、简洁的播放界面与跨终端适配，让每晚的观剧时间更有条理。打开蜜瓜电影网，选集、续播、收藏一次搞定。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览剧集片单</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>3600+</strong><span>在架剧集集数</span></li>
+          <li><strong>28</strong><span>内容分类标签</span></li>
+          <li><strong>4K</strong><span>高清画质适配</span></li>
+          <li><strong>7×24</strong><span>更新维护</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1000&q=80" alt="蜜瓜电影网在线观看电视剧免费的居家观剧场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">Guide</div>
+        <h2>蜜瓜电影网在线观看电视剧免费：三步进入观剧状态</h2>
+        <p>很多新用户第一次来到蜜瓜电影网，会先问“哪里能找到免费电视剧”。蜜瓜电影网的思路很简单：把入口做少，把信息做清，让想看剧的人不必在按钮之间来回寻找。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="k">第一步</span>
+          <h3>挑选想看的方向</h3>
+          <p>先从题材标签里确定口味：都市情感适合睡前轻松观看，悬疑推理适合周末连刷，古装传奇往往节奏更慢、更适合配合解说与剧评一起看。蜜瓜电影网电视剧频道把标签放在显眼位置，点击即可切换，不必翻多家站点。</p>
+        </article>
+        <article class="card">
+          <span class="k">第二步</span>
+          <h3>核对分集与更新</h3>
+          <p>进入剧集页面后，先看分集列表与更新标识。蜜瓜电影网会标注当前可观看的集数、最近更新时间与清晰度，帮助用户判断是否适合现在开始追，避免刚看完开头就卡在更新节奏上。</p>
+        </article>
+        <article class="card">
+          <span class="k">第三步</span>
+          <h3>收藏后继续追</h3>
+          <p>喜欢一部剧，点一下收藏，下一次就能从片单里直接找到它。蜜瓜电影网的收藏仅保存在当前设备，不涉及账号注册，看剧过程保持轻量，适合只想快速找到免费电视剧资源的用户。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">Library</div>
+        <h2>蜜瓜电影网在线观看电视剧免费剧集片单</h2>
+        <p>下面的片单覆盖近期热度较高的几类剧集。你可以直接输入剧名进行筛选，也可以点击标签查看同一题材下的更多内容。片单会随更新节奏调整，收藏功能会帮你记住那些还没看完的剧。</p>
+      </div>
+
+      <div class="filter-bar">
+        <form class="search-form" id="searchForm" role="search">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索剧集</label>
+          <input id="searchInput" type="search" placeholder="输入剧名或题材，例如：悬疑、都市">
+          <button class="btn btn-primary" type="submit">搜索</button>
+        </form>
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="都市">都市</button>
+          <button class="chip" data-cat="悬疑">悬疑</button>
+          <button class="chip" data-cat="古装">古装</button>
+          <button class="chip" data-cat="年代">年代</button>
+        </div>
+      </div>
+
+      <div class="drama-grid" id="dramaGrid">
+        <article class="drama" data-cat="都市" data-title="晚风里的合租室友">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517605816226-2d0c0d3c2d1f?auto=format&fit=crop&w=600&q=80" alt="都市情感剧晚风里的合租室友宣传图" loading="lazy">
+            <span class="tag">都市</span>
+          </figure>
+          <div class="drama-body">
+            <h3>晚风里的合租室友</h3>
+            <div class="drama-meta">32集 · 都市情感 · 更新至24集</div>
+            <p>合租生活中的日常摩擦，与慢慢升温的相互理解。</p>
+            <div class="drama-foot">
+              <button class="like-btn" data-like="18">♥ <span>18</span></button>
+              <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="悬疑" data-title="第七号灯塔">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=600&q=80" alt="悬疑剧第七号灯塔的海边灯塔剧照" loading="lazy">
+            <span class="tag">悬疑</span>
+          </figure>
+          <div class="drama-body">
+            <h3>第七号灯塔</h3>
+            <div class="drama-meta">24集 · 悬疑推理 · 更新至24集</div>
+            <p>灯塔守夜人的失踪，牵出小城二十年旧案。</p>
+            <div class="drama-foot">
+              <button class="like-btn" data-like="43">♥ <span>43</span></button>
+              <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="古装" data-title="青梅煮酒问长安">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=600&q=80" alt="古装传奇剧青梅煮酒问长安的古建筑剧照" loading="lazy">
+            <span class="tag">古装</span>
+          </figure>
+          <div class="drama-body">
+            <h3>青梅煮酒问长安</h3>
+            <div class="drama-meta">40集 · 古装传奇 · 更新至30集</div>
+            <p>驿道上的少年与朝堂里的旧臣，共赴一场长安之约。</p>
+            <div class="drama-foot">
+              <button class="like-btn" data-like="27">♥ <span>27</span></button>
+              <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="年代" data-title="铁轨尽头的春天">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=600&q=80" alt="年代情感剧铁轨尽头的春天的铁路风景剧照" loading="lazy">
+            <span class="tag">年代</span>
+          </figure>
+          <div class="drama-body">
+            <h3>铁轨尽头的春天</h3>
+            <div class="drama-meta">36集 · 年代情感 · 更新至18集</div>
+            <p>一座小站，三代铁道人的坚守与告别。</p>
+            <div class="drama-foot">
+              <button class="like-btn" data-like="15">♥ <span>15</span></button>
+              <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="都市" data-title="便利店的午夜灯光">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80" alt="都市治愈剧便利店的午夜灯光的夜间街景" loading="lazy">
+            <span class="tag">都市</span>
+          </figure>
+          <div class="drama-body">
+            <h3>便利店的午夜灯光</h3>
+            <div class="drama-meta">28集 · 都市治愈 · 更新至28集</div>
+            <p>深夜进店的每个人，都带着一段不愿多说的事。</p>
+            <div class="drama-foot">
+              <button class="like-btn" data-like="31">♥ <span>31</span></button>
+              <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="悬疑" data-title="回声档案室">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=80" alt="悬疑剧回声档案室的旧档案场景" loading="lazy">
+            <span class="tag">悬疑</span>
+          </figure>
+          <div class="drama-body">
+            <h3>回声档案室</h3>
+            <div class="drama-meta">20集 · 悬疑推理 · 更新至20集</div>
+            <p>一盒被标注为“作废”的磁带，改写了整支调查组的方向。</p>
+            <div class="drama-foot">
+              <button class="like-btn" data-like="22">♥ <span>22</span></button>
+              <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="古装" data-title="云中锦书">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=600&q=80" alt="古装轻喜剧云中锦书的山间建筑剧照" loading="lazy">
+            <span class="tag">古装</span>
+          </figure>
+          <div class="drama-body">
+            <h3>云中锦书</h3>
+            <div class="drama-meta">30集 · 古装轻喜 · 更新至12集</div>
+            <p>驿站小吏误收一封密信，从此卷入江湖与庙堂之间。</p>
+            <div class="drama-foot">
+              <button class="like-btn" data-like="19">♥ <span>19</span></button>
+              <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="年代" data-title="十七岁的放映员">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="年代成长剧十七岁的放映员的放映机剧照" loading="lazy">
+            <span class="tag">年代</span>
+          </figure>
+          <div class="drama-body">
+            <h3>十七岁的放映员</h3>
+            <div class="drama-meta">26集 · 年代成长 · 更新至26集</div>
+            <p>一台旧放映机，串起整座县城的孩子与夏天。</p>
+            <div class="drama-foot">
+              <button class="like-btn" data-like="14">♥ <span>14</span></button>
+              <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到匹配的剧集，换一个关键词或标签试试，例如“悬疑”或“都市”。</p>
+    </div>
+  </section>
+
+  <section id="quality">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=80" alt="蜜瓜电影网高清剧集在线播放的画质设置界面示意" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-tag">Quality</div>
+        <h2>高清剧集在线播放，也要看得舒服</h2>
+        <p>免费电视剧并不等于将就体验。蜜瓜电影网在清晰度切换、剧集列表与页面加载上做了不少细节处理，让用户在不同网络、不同设备上都能稳定观看。流畅度、字幕可读性与音量平衡，是判断一部剧是否值得连刷的关键。</p>
+        <ul class="checklist">
+          <li>清晰度随网络自适应，弱网时可手动切换到标清，减少缓冲等待。</li>
+          <li>剧集列表按顺序排列，支持按更新状态快速定位最近一集。</li>
+          <li>移动端页面按屏幕宽度重排，播放区域与选集区域上下分布，避免误触。</li>
+          <li>页面资源按需加载，首屏优先呈现关键词与导航，减少等待时间。</li>
+          <li>夜间观看提供提示，建议降低屏幕亮度并保持合适观看距离。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">Tips</div>
+        <h2>蜜瓜电影网追剧技巧与内容解析</h2>
+        <p>电视剧的观看体验，往往取决于观看节奏与信息准备。下面几条经验来自长期追剧的用户反馈，可以帮助你更高效地在蜜瓜电影网在线观看电视剧免费资源，减少来回切换与查找的成本。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>先看剧集简介再决定</h3>
+          <p>简介能帮你在三分钟内判断这部剧是否合口味。悬疑剧通常在前两集埋下关键线索，都市剧则更依赖人物关系铺陈。蜜瓜电影网的剧集卡片保留了更新进度与题材标签，看简介的同时就能判断投入时间。</p>
+        </article>
+        <article class="card">
+          <h3>按题材集中观看</h3>
+          <p>把同一题材的剧放在同一段时间观看，更容易进入剧情语境。例如周末集中看悬疑推理，工作日晚上选择都市短剧，观剧的疲劳感会明显下降。标签筛选功能就是为这种观看习惯准备的。</p>
+        </article>
+        <article class="card">
+          <h3>善用收藏与留言</h3>
+          <p>看到一半休息时，收藏比记住集数更可靠。页面下方的留言区可以记录追剧心得，也可以把它当作小型剧评集散地，方便下次回来时迅速找回当时的观看状态。</p>
+        </article>
+        <article class="card">
+          <h3>关注更新节奏</h3>
+          <p>连载剧的更新节奏会影响观剧体验。蜜瓜电影网会在剧集卡片上标注更新进度，用户可以据此安排追剧时间。若某部剧更新较慢，不妨先收藏，等攒够集数再一次性看完。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">FAQ</div>
+        <h2>关于蜜瓜电影网在线观看电视剧免费的常见问答</h2>
+        <p>下面整理了用户最常问到的几个问题。点击标题即可展开查看，若仍有疑问，可以通过页面底部的分享方式把问题发给朋友一起讨论。</p>
+      </div>
+      <div class="accordion" id="accordion">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">蜜瓜电影网在线观看电视剧免费需要注册吗？</button>
+          <div class="acc-panel">不需要。蜜瓜电影网电视剧频道的浏览、搜索与筛选均可直接使用。收藏状态保存在当前设备浏览器中，不依赖账号系统，页面也不强制用户留下个人信息。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">找不到想看的剧怎么办？</button>
+          <div class="acc-panel">先在片单顶部的搜索框输入剧名或题材关键词，例如“悬疑”“都市”“古装”。若仍无结果，可尝试用更简短的关键词重新搜索，或切换标签查看同类剧集，片单会随更新节奏持续调整。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">手机上观看会不会卡顿？</button>
+          <div class="acc-panel">蜜瓜电影网采用响应式布局，移动端会自动调整信息密度。播放卡顿通常与网络环境有关，建议先切换清晰度到标清，并关闭其他占用带宽的应用，再重新尝试。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">收藏的剧集换设备后还在吗？</button>
+          <div class="acc-panel">收藏保存在当前浏览器本地，换设备或清理浏览器数据后不会同步。若想长期保留片单，可以用复制链接或分享功能把剧集页面发给自己的常用设备，方便再次打开。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">剧集更新多久一次？</button>
+          <div class="acc-panel">更新节奏与剧集本身的排播有关，蜜瓜电影网会在剧集卡片中标注当前更新集数与进度。连载剧通常按周更新，完结剧则一次性提供已上线的集数，便于安排连看。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">Community</div>
+        <h2>蜜瓜电影网互动留言与分享</h2>
+        <p>看完一集想留下感受，或者想把剧集推荐给朋友，都可以在这里完成。留言仅保存在当前页面，刷新后不会保留，方便记录当下的观剧心情。</p>
+      </div>
+
+      <div class="comment-box">
+        <label for="commentInput" style="font-weight:700">写下你的观剧感受</label>
+        <textarea id="commentInput" placeholder="例如：第七号灯塔前两集的线索埋得很细，适合连刷……"></textarea>
+        <div class="share-row">
+          <button class="btn btn-primary" id="publishBtn">发布留言</button>
+          <button class="small-btn" id="copyBtn">复制本页链接</button>
+          <button class="small-btn" id="shareBtn">分享给朋友</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><strong>小满</strong>：晚风里的合租室友节奏挺舒服，适合晚上放松看。</li>
+          <li><strong>阿栗</strong>：第七号灯塔的悬念设置很稳，灯塔这个场景选得好。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>蜜瓜电影网</h3>
+      <p>蜜瓜电影网在线观看电视剧免费，聚焦高清剧集在线播放、分集更新与追剧片单，为喜欢国产剧与海外剧的用户提供简洁、清晰的浏览体验。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#library">剧集片单</a></li>
+        <li><a href="#quality">播放体验</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门标签</h3>
+      <ul>
+        <li><a href="#library">都市情感电视剧</a></li>
+        <li><a href="#library">悬疑推理剧集</a></li>
+        <li><a href="#library">古装传奇剧</a></li>
+        <li><a href="#library">年代成长剧</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 蜜瓜电影网 · 电视剧频道</span>
+    <span>蜜瓜电影网在线观看电视剧免费 · 高清剧集在线播放</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var grid=document.getElementById('dramaGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.drama'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var searchForm=document.getElementById('searchForm');
+  var chips=document.querySelectorAll('.chip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=card.getAttribute('data-title').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchCat=(currentCat==='all'||cat===currentCat);
+      var matchKw=(!kw||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var show=matchCat&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast(searchInput.value.trim()?'已按关键词筛选':'已显示全部剧集');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  grid.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      var on=btn.classList.toggle('on');
+      span.textContent=on?n+1:n;
+      btn.setAttribute('aria-pressed',on?'true':'false');
+    });
+  });
+
+  /* 收藏 */
+  grid.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.innerHTML=on?'★ 已收藏':'★ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.acc-item').forEach(function(item){
+    var btn=item.querySelector('.acc-btn');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 留言发布 */
+  var publishBtn=document.getElementById('publishBtn');
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  publishBtn.addEventListener('click',function(){
+    var val=commentInput.value.trim();
+    if(!val){showToast('请先写下你的观剧感受');return;}
+    var li=document.createElement('li');
+    var strong=document.createElement('strong');
+    strong.textContent='我';
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode('：'+val));
+    commentList.insertBefore(li,commentList.firstChild);
+    commentInput.value='';
+    showToast('留言已发布');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示，可把蜜瓜电影网推荐给朋友');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"蜜瓜电影网",
+  "alternateName":"蜜瓜电影网电视剧频道",
+  "url":"https://migua-movie.example.com/",
+  "description":"蜜瓜电影网在线观看电视剧免费，提供高清剧集在线播放、分集更新与追剧片单。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://migua-movie.example.com/#library?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
