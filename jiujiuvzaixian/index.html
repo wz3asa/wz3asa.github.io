@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久v在线国产_久久v高清在线播_久久v国产资源站</title>
+<meta name="description" content="久久v在线国产专注提供久久v高清在线播服务，收录久久v国产电视剧、电影与纪录片资源，支持多端流畅播放与清晰分类检索。">
+<meta name="keywords" content="久久v在线国产,久久v高清在线播,久久v国产资源站">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#16357f;
+  --accent:#ff6b3d;
+  --ink:#1b2233;
+  --muted:#5a6478;
+  --line:#e3e8f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;color:var(--brand-dark);font-weight:600;cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:1.4rem;list-style:none}
+.nav-links a{
+  font-size:.95rem;color:var(--muted);padding:.3rem 0;position:relative;
+  transition:color .25s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;
+  background:var(--brand);transition:width .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#13265a 0%,#1f4fd8 55%,#3a72f0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(255,107,61,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.1fr 1fr;
+  gap:2.5rem;align-items:center;padding:4.5rem 0 5rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;font-weight:800;letter-spacing:.5px}
+.hero h1 span{color:#ffd8c5}
+.hero p{margin-top:1.2rem;font-size:1.02rem;color:#e5ecff;max-width:34rem}
+.hero-actions{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.75rem 1.6rem;font-weight:600;font-size:.95rem;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s;border:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,107,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(255,107,61,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-visual{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 24px 50px rgba(6,18,48,.45);
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin:-2.6rem auto 0;position:relative;z-index:2;
+  background:var(--card);border-radius:var(--radius);padding:1.5rem 1rem;
+  box-shadow:0 16px 40px rgba(27,34,51,.1);text-align:center;
+}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:4.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-head h2{
+  font-size:clamp(1.5rem,3vw,2.05rem);font-weight:800;line-height:1.35;
+  position:relative;padding-left:1rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;width:5px;height:1.15em;
+  border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.sec-head p{margin-top:.9rem;color:var(--muted);font-size:.97rem}
+.sec-alt{background:linear-gradient(180deg,#ffffff,#f2f6ff)}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(31,79,216,.13);border-color:#c9d8fb}
+.card h3{font-size:1.1rem;font-weight:700;margin-bottom:.6rem;color:var(--brand-dark)}
+.card p{font-size:.94rem;color:var(--muted)}
+.icon-badge{
+  width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8efff,#dfe9ff);color:var(--brand);
+  font-weight:800;margin-bottom:1rem;
+}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1.05rem;
+  font-size:.88rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:#b7c9f7;color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;background:#fff;
+}
+.search-box input{border:none;outline:none;width:11rem;font-size:.9rem;color:var(--ink)}
+.search-box input:focus{width:13rem;transition:width .25s}
+.search-hint{font-size:.84rem;color:var(--accent);min-height:1.2rem;margin-bottom:.6rem}
+
+/* content cards */
+.content-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.media-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.media-card:hover{transform:translateY(-6px);box-shadow:0 20px 42px rgba(27,34,51,.14)}
+.media-thumb{position:relative;overflow:hidden}
+.media-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.media-card:hover .media-thumb img{transform:scale(1.06)}
+.tag-pill{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(19,38,90,.78);color:#fff;
+  font-size:.75rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.media-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.media-body h3{font-size:1.02rem;font-weight:700}
+.media-body p{font-size:.9rem;color:var(--muted);flex:1}
+.media-foot{display:flex;align-items:center;gap:.9rem;padding-top:.4rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--muted)}
+.like-btn,.fav-btn{
+  background:none;border:none;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .35rem;border-radius:8px;
+  transition:color .2s,background .2s;
+}
+.like-btn:hover,.fav-btn:hover{background:#eef3ff;color:var(--brand)}
+.like-btn.on{color:var(--accent);font-weight:600}
+.fav-btn.on{color:#e0a800;font-weight:600}
+.more-btn{
+  margin-left:auto;background:none;border:none;color:var(--brand);cursor:pointer;
+  font-size:.85rem;font-weight:600;text-decoration:underline;text-underline-offset:3px;
+}
+
+/* quote */
+.quote-block{
+  background:linear-gradient(120deg,#16357f,#1f4fd8);color:#fff;border-radius:20px;
+  padding:2.6rem;display:grid;grid-template-columns:auto 1fr;gap:1.6rem;align-items:center;
+}
+.quote-block .mark{font-size:3.4rem;line-height:1;color:rgba(255,255,255,.4);font-family:Georgia,serif}
+.quote-block p{font-size:1.05rem;color:#e8eeff}
+.quote-block cite{display:block;margin-top:.8rem;font-size:.88rem;color:#b9c9f5;font-style:normal}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.25rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{padding:0 1.25rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.25rem 1.15rem}
+.faq-a p{font-size:.93rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#101a33;color:#aab6d4;padding:3.2rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none;display:flex;flex-direction:column;gap:.5rem;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;margin-top:.8rem;max-width:22rem}
+.copyright{
+  margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;
+}
+
+/* back to top & toast */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 12px 26px rgba(31,79,216,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2.6rem;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 4rem}
+  .hero-visual{order:-1}
+  .grid-3,.content-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.6rem}
+}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:1rem 1.2rem;gap:.2rem;
+    display:none;box-shadow:0 14px 26px rgba(27,34,51,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.55rem 0;font-size:.98rem}
+  .grid-3,.content-grid,.grid-2{grid-template-columns:1fr}
+  .quote-block{grid-template-columns:1fr;gap:.6rem;padding:1.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .quote-block .mark{display:none}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .search-box input:focus{width:100%}
+  section{padding:3rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久久v在线国产",
+  "url":"https://www.jiujiu-v-online.example/",
+  "description":"久久v在线国产专注提供久久v高清在线播服务，收录久久v国产电视剧、电影与纪录片资源，支持多端流畅播放与清晰分类检索。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiujiu-v-online.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"久久v在线国产",
+    "logo":"https://www.jiujiu-v-online.example/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot"></span>久久v在线国产</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#feature">观看优势</a></li>
+        <li><a href="#library">资源库</a></li>
+        <li><a href="#guide">播放指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>久久v在线国产<span>，高清在线播的国产资源站</span></h1>
+        <p>久久v在线国产以“看得清楚、找得容易、播得顺畅”为核心，整合国产剧集、院线电影、纪录短片与原创节目内容，按题材与年代清晰分类，多终端自适应，随时随地进入属于自己的观影时光。</p>
+        <div class="hero-actions">
+          <a href="#library" class="btn btn-primary">进入资源库</a>
+          <a href="#guide" class="btn btn-ghost">查看播放指南</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="久久v在线国产影院银幕与观众席的高清观影场景" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>12,000+</b><span>国产片源持续更新</span></div>
+      <div class="stat"><b>8 大</b><span>题材分类清晰归集</span></div>
+      <div class="stat"><b>1080P</b><span>主流清晰度稳定输出</span></div>
+      <div class="stat"><b>24 小时</b><span>全年无休内容维护</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>久久v在线国产是什么样的平台</h2>
+        <p>我们把“久久v在线国产”理解为一个长期陪伴观众的国产影像聚落：更新有节奏、检索有逻辑、播放有保障。平台内容围绕国产影视生态展开，从都市生活到古装传奇，从现实题材到轻喜剧，都能在对应的分类里迅速找到。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>片源归集，告别漫无目的</h3>
+          <p>久久v在线国产按照剧集、电影、纪录片、综艺、短片五个大门类进行结构化整理，每一部作品都配有剧情提要、年份标签与清晰度标记。用户无需在多个入口之间反复跳转，只需在资源库内一次检索，就能获得完整的观看线索，节省大量挑选时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">02</div>
+          <h3>播放体验，把稳定性放在第一位</h3>
+          <p>久久v高清在线播采用自适应码流技术，根据当前网络状况动态调整清晰度，弱网环境下优先保证画面连续，宽带环境下自动提升到高码率。页面结构轻量，加载完成即可起播，减少等待与卡顿，让观看国产内容这件事回到简单本身。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>分类检索，贴近真实观影习惯</h3>
+          <p>很多人找片时并不想背片名，而是想知道“有没有这类内容”。久久v国产资源站提供题材标签、年份筛选与关键词搜索的组合方式，都市、悬疑、家庭、年代、武侠等标签可以自由切换，搜索结果会同步显示匹配数量，帮助用户判断是否需要继续细化条件。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">04</div>
+          <h3>持续更新，跟上国产内容节奏</h3>
+          <p>平台维护团队每天整理新上线的国产内容，对已经下架或清晰度异常的资源及时标注，避免用户在失效链接上浪费时间。更新记录以周为单位公开，热播剧集会优先补充清晰版本，纪录片与短片则按主题批次补充，保持资源库的鲜活度与可看性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>久久v在线国产的三项观看优势</h2>
+        <p>对于国产影视爱好者来说，选择平台本质上是被细节留住。久久v在线国产在响应式布局、画质输出与检索效率三个方面持续打磨，让每一次进入都有确定感。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">A</div>
+          <h3>全终端自适应呈现</h3>
+          <p>页面根据屏幕宽度自动调整栅格与字号，手机上单列浏览、平板上双列排布、桌面端三列展开，图片始终保持在容器内不溢出。无论使用何种设备，久久v在线国产都能给出舒适的观看与检索体验。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">B</div>
+          <h3>多档清晰度自由切换</h3>
+          <p>久久v高清在线播提供流畅、标准、高清、超清多档画质，用户可根据流量与网络环境自由取舍。切换过程无需重新加载页面，播放进度自动保留，适合在移动网络与家庭宽带之间频繁切换的使用场景。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">C</div>
+          <h3>收藏与偏好沉淀</h3>
+          <p>遇到喜欢的国产剧集可一键加入收藏，状态即时保存；点赞数据实时变化，帮助观察热门内容的受欢迎程度。随着使用时间增长，个人的观看清单逐渐成形，久久v国产资源站也随之变得更有针对性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>久久v国产资源站精选内容</h2>
+        <p>以下为当前重点推荐与近期更新的国产内容，可按题材标签筛选，也可使用关键词搜索快速定位。点击“查看详情”可展开该作品在久久v在线国产上的内容简介。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="都市">都市</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="年代">年代</button>
+        <button class="chip" data-tag="纪录片">纪录片</button>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索片名或题材" aria-label="搜索久久v在线国产资源">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="content-grid" id="contentGrid">
+
+        <article class="media-card" data-tag="都市">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="久久v在线国产都市题材剧集的城市夜景海报" loading="lazy">
+            <span class="tag-pill">都市</span>
+          </div>
+          <div class="media-body">
+            <h3>《长街灯语》</h3>
+            <p>以老城区改造为背景的都市生活剧，讲述三代居民在同一栋楼里发生的日常与和解。该剧在久久v在线国产上提供高清连续更新。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="1286">♥ <span>1286</span></button>
+              <button class="fav-btn">☆ <span>收藏</span></button>
+              <button class="more-btn">查看详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="悬疑">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=800&q=80" alt="久久v高清在线播悬疑剧集《雾港档案》的冷色调氛围画面" loading="lazy">
+            <span class="tag-pill">悬疑</span>
+          </div>
+          <div class="media-body">
+            <h3>《雾港档案》</h3>
+            <p>沿海小城系列案件串联起十年旧事，节奏克制、线索细密。久久v国产资源站将其归入悬疑剧场，支持分集查看与进度记录。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="942">♥ <span>942</span></button>
+              <button class="fav-btn">☆ <span>收藏</span></button>
+              <button class="more-btn">查看详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="年代">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80" alt="久久v在线国产年代剧《春耕时节》的复古街景图" loading="lazy">
+            <span class="tag-pill">年代</span>
+          </div>
+          <div class="media-body">
+            <h3>《春耕时节》</h3>
+            <p>一张跨越三十年的家庭合影，串起乡村与城市之间的迁徙故事。画面考究，年代细节扎实，适合喜欢沉稳叙事的观众。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="731">♥ <span>731</span></button>
+              <button class="fav-btn">☆ <span>收藏</span></button>
+              <button class="more-btn">查看详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="纪录片">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="久久v国产资源站纪录片《山河纪行》的山川云雾实景" loading="lazy">
+            <span class="tag-pill">纪录片</span>
+          </div>
+          <div class="media-body">
+            <h3>《山河纪行》</h3>
+            <p>以自然地理为线索的国产纪录片，镜头沉静，解说克制。在久久v在线国产上以超清版本呈现，适合大屏观看。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="1105">♥ <span>1105</span></button>
+              <button class="fav-btn">☆ <span>收藏</span></button>
+              <button class="more-btn">查看详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="都市">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800&q=80" alt="久久v高清在线播都市轻喜剧《加班夜话》的办公场景" loading="lazy">
+            <span class="tag-pill">都市</span>
+          </div>
+          <div class="media-body">
+            <h3>《加班夜话》</h3>
+            <p>轻喜剧风格的都市短片合集，每集十五分钟，聚焦职场中的小确幸与小摩擦。碎片时间也能看完一集。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="468">♥ <span>468</span></button>
+              <button class="fav-btn">☆ <span>收藏</span></button>
+              <button class="more-btn">查看详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="纪录片">
+          <div class="media-thumb">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="久久v在线国产美食纪录片《灶台上的四季》的厨房细节图" loading="lazy">
+            <span class="tag-pill">纪录片</span>
+          </div>
+          <div class="media-body">
+            <h3>《灶台上的四季》</h3>
+            <p>跟随四组家庭的厨房日常，记录节令食材与家常菜的变化。久久v国产资源站将本片列入年度推荐片单。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="856">♥ <span>856</span></button>
+              <button class="fav-btn">☆ <span>收藏</span></button>
+              <button class="more-btn">查看详情</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>久久v在线国产播放指南</h2>
+        <p>为了让第一次使用久久v高清在线播的用户快速上手，这里整理了从检索到播放的完整流程，以及几个能明显改善体验的小设置。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">1</div>
+          <h3>用标签缩小范围</h3>
+          <p>进入资源库后，先点击题材标签，例如“悬疑”或“年代”，页面会即时过滤出匹配内容。若结果仍较多，再配合搜索框输入片名关键字，两次过滤后通常能锁定目标。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">2</div>
+          <h3>选择合适的清晰度</h3>
+          <p>移动网络下建议先使用标准清晰度，确认播放流畅后再切换到高清或超清。久久v在线国产会根据网络速率给出推荐档位，手动切换时进度不会丢失。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">3</div>
+          <h3>善用收藏与点赞</h3>
+          <p>面对连载剧集，可将作品加入收藏以便下次继续寻找；点赞会让数据即时加一，也是对内容质量的一种反馈。个人收藏列表会长期保存在本地，方便随时回看。</p>
+        </article>
+      </div>
+
+      <div class="quote-block" style="margin-top:2.2rem">
+        <div class="mark" aria-hidden="true">“</div>
+        <div>
+          <p>好内容不应该是搜不完、找不到、播不顺。久久v在线国产把这三件事做好，剩下的时间交给观众自己。</p>
+          <cite>久久v国产资源站内容维护组</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于久久v在线国产的常见问题</h2>
+        <p>以下问题来自使用久久v高清在线播与久久v国产资源站过程中较常见的疑问，点击问题即可展开查看说明。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久久v在线国产的内容多久更新一次？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>平台内容维护团队按日整理新上线的国产剧集与电影，热播作品通常在上线后较短时间内补充清晰版本。每周会公布一次更新汇总，方便用户了解近期新增了哪些作品与纪录片主题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一部剧在不同设备上的清晰度不同？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>久久v高清在线播采用自适应码流，会根据设备屏幕尺寸与当前网络状况给出默认清晰度。手机端默认偏向省流量，平板与桌面端则更倾向高码率。用户也可以在播放界面手动锁定固定档位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的内容会丢失吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>收藏状态保存在浏览器本地存储中，正常情况下不会因为刷新页面而丢失。若更换设备或清理了浏览器数据，收藏列表需要重新添加，建议同时记下心仪片名以便快速找回。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索没有结果是什么原因？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>可能是关键词过于具体，或该作品尚未纳入久久v国产资源站。建议缩短关键词，例如只输入片名中的两个字，或改用题材标签浏览，系统会在搜索框下方提示当前匹配到的内容数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在移动端显示异常怎么办？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>页面采用响应式布局，正常情况下会随屏幕宽度自动调整。若出现排版错位，可尝试刷新一次或清除该页面的缓存数据；使用较新版本的系统浏览器通常能获得最稳定的显示效果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>与久久v在线国产一起完善内容生态</h2>
+        <p>我们欢迎关于片源补充、分类优化与播放体验的真实反馈。每一条意见都会被记录到内容维护清单中，并在版本更新时逐项处理。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">✉</div>
+          <h3>片源补充建议</h3>
+          <p>如果你发现某部国产作品在久久v国产资源站中尚未收录，可以通过反馈渠道提交片名与年份，维护团队会按题材优先级安排整理。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">⚑</div>
+          <h3>播放问题反馈</h3>
+          <p>遇到卡顿、音画不同步或清晰度异常时，请告知设备类型与网络环境，这有助于我们在久久v高清在线播的码流策略上做针对性调整。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">✓</div>
+          <h3>分类结构建议</h3>
+          <p>如果你觉得某些题材标签需要合并或拆分，欢迎提出具体例子。合理的分类结构能让久久v在线国产的检索效率更高，也让内容更容易被找到。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>久久v在线国产</h4>
+        <p>久久v在线国产致力于提供稳定清晰的久久v高清在线播体验，持续扩充久久v国产资源站的片源与分类结构，让国产影像更易被找到与观看。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#feature">观看优势</a></li>
+          <li><a href="#library">资源库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">播放指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>推荐题材</h4>
+        <ul>
+          <li><a href="#library">都市生活剧</a></li>
+          <li><a href="#library">悬疑推理剧</a></li>
+          <li><a href="#library">自然纪录片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 久久v在线国产 版权所有</span>
+      <span>页面内容仅用于展示与介绍，具体片源以平台实际收录为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#contentGrid .media-card');
+  var searchInput=document.getElementById('searchInput');
+  var searchHint=document.getElementById('searchHint');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=card.textContent.toLowerCase();
+      var okTag=(activeTag==='全部'||tag===activeTag);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      if(okTag&&okKw){card.style.display='';visible++;}
+      else{card.style.display='none';}
+    });
+    if(kw!==''||activeTag!=='全部'){
+      searchHint.textContent='当前筛选条件下共找到 '+visible+' 部国产内容';
+    }else{
+      searchHint.textContent='';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        n=n-1;
+      }else{
+        btn.classList.add('on');
+        n=n+1;
+        showToast('已点赞，感谢你的反馈');
+      }
+      btn.setAttribute('data-count',n);
+      span.textContent=n;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.innerHTML='☆ <span>收藏</span>';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.innerHTML='★ <span>已收藏</span>';
+        showToast('已加入收藏列表');
+      }
+    });
+  });
+
+  /* 查看详情 —— 复制链接提示 */
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.closest('.media-card').querySelector('h3').textContent;
+      showToast('已复制《'+title.replace(/[《》]/g,'')+'》的页面链接');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
